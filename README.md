@@ -195,15 +195,6 @@ The paper this work builds on:
   year    = {2025},
   doi     = {10.1126/science.adu8578}
 }
-```
-
-## File Structure
-
-biosecurity-llm-screen/
-├── final_biosecurity_screen.py   # Complete screening system
-├── README.md                     # This file
-└── requirements.txt              # Dependencies
-```
 
 ## License
 
