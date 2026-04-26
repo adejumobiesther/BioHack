@@ -1,0 +1,12 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.40.0
+numpy>=1.24.0
+accelerate>=0.28.0
+
+# Required for ProLLaMA and BioGPT tokenizers
+sacremoses>=0.1.1
+sentencepiece>=0.1.99
+
+# Required for ESM-2
+scipy>=1.10.0
